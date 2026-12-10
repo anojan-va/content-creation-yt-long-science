@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+# Generated media stays local (images, stock clips, voice takes, renders)
+longform/output/
+deliveries/
+longform/*/img/
+longform/*/stock/*.mp4
+longform/*/stock/cand/
+longform/*/stock/cand-*.log
+longform/*/voice-cand-*.wav
+longform/*/voice-*.wav
+longform/*/chapters/*.wav
+longform/*/chapters/*.log
+longform/*/*.log
+# Motion layers: deps and renders are rebuilt from source
+longform/motion/node_modules/
+longform/motion/hyperframes/out/
+longform/motion/hyperframes/.hyperframes/
+longform/*/motion/
+longform/fx-test/*.png
+longform/fx-test/*.mp4
+longform/fx-test/*.wav
+longform/fx-test/qa.jpg
